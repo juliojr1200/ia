@@ -1,0 +1,70 @@
+# =========================
+# 🔐 SECRETS (CRÍTICO)
+# =========================
+.env
+**/.env
+*.env
+.env.*
+
+# =========================
+# 🐍 Python
+# =========================
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# 📦 Dependências / build
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# 💻 Sistema operacional
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# 🧠 IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# =========================
+# 🧪 Testes / cache
+# =========================
+.pytest_cache/
+.mypy_cache/
+coverage/
+
+# =========================
+# 📁 Arquivos temporários
+# =========================
+*.tmp
+*.temp
+
+# =========================
+# 📊 Dados sensíveis (opcional)
+# =========================
+*.csv
+*.xlsx
+
+# =========================
+# 🔒 Configs locais
+# =========================
+config.local.*
+settings.local.*

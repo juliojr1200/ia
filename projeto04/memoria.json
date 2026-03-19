@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "qual é meu nome?"
+  },
+  {
+    "role": "assistant",
+    "content": "Infelizmente, não tenho acesso a informações pessoais sobre você, então não posso determinar seu nome. Nossa conversa começou do zero, e não há um histórico prévio. Se você quiser compartilhar seu nome, estou aqui para conversar!"
+  }
+]
